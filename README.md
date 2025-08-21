@@ -19,21 +19,21 @@ Perfect for testing location search functionality, timezone handling, and geogra
 ### Installation
 
 ```bash
-pip install fake-user-generator
+pip install fakeuser
 ```
 
 ### Generate Users
 
 ```bash
 # Generate 100 users with realistic locations
-fake-users 100
+fakeuser 100
 
 # Save to a file
-fake-users 500 --output users.json
+fakeuser 500 --output users.json
 
 # Generate users and view cache info
-fake-users 50 --output test.json
-fake-users --show-cache
+fakeuser 50 --output test.json
+fakeuser --show-cache
 ```
 
 That's it! The tool automatically:
@@ -44,7 +44,7 @@ That's it! The tool automatically:
 
 ## How It Works
 
-The `fake-users` command performs these steps automatically:
+The `fakeuser` command performs these steps automatically:
 
 1. **Fetches Random Users**: Downloads user data from randomuser.me API
 2. **Downloads Cities Data**: Gets the latest cities15000.txt from [GeoNames](https://download.geonames.org/export/dump/cities15000.zip) (no account required!)
@@ -61,20 +61,20 @@ The `fake-users` command performs these steps automatically:
 
 ```bash
 # Basic usage
-fake-users 100                          # Generate 100 users
+fakeuser 100                          # Generate 100 users
 
 # Save to file  
-fake-users 500 --output users.json     # Save to specific file
+fakeuser 500 --output users.json     # Save to specific file
 
 # Force refetch users (cities are always cached)
-fake-users 50 --force-users            # Force refetch users
+fakeuser 50 --force-users            # Force refetch users
 
 # Custom cache directory
-fake-users 1000 --cache-dir /tmp/cache # Use custom cache directory
+fakeuser 1000 --cache-dir /tmp/cache # Use custom cache directory
 
 # Cache management
-fake-users --show-cache                 # Show cache information
-fake-users --clear-cache               # Clear all cached data
+fakeuser --show-cache                 # Show cache information
+fakeuser --clear-cache               # Clear all cached data
 ```
 
 ## Output Format

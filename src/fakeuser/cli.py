@@ -19,12 +19,12 @@ def main():
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
-  fake-users 100                          # Generate 100 users
-  fake-users 500 --output users.json     # Save to specific file
-  fake-users 50 --force-users            # Force refetch users
-  fake-users 1000 --cache-dir /tmp/cache # Use custom cache directory
-  fake-users --show-cache                # Show cache information
-  fake-users --clear-cache               # Clear all cached data
+  fakeuser 100                          # Generate 100 users
+  fakeuser 500 --output users.json     # Save to specific file
+  fakeuser 50 --force-users            # Force refetch users
+  fakeuser 1000 --cache-dir /tmp/cache # Use custom cache directory
+  fakeuser --show-cache                # Show cache information
+  fakeuser --clear-cache               # Clear all cached data
         """
     )
     

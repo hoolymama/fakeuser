@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Setup script for fake-user-generator package
+Setup script for fakeuser package
 """
 
 from setuptools import setup, find_packages
@@ -9,14 +9,20 @@ with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
 setup(
-    name="fake-user-generator",
+    name="fakeuser",
     version="1.0.0",
-    author="Your Name",
-    author_email="your.email@example.com",
+    author="Julian Man",
+    author_email="julian.mann@gmail.com",
     description="Generate realistic user data with accurate geographic information",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/fake-user-generator",
+    url="https://github.com/hoolymama/fakeuser",
+    project_urls={
+        "Bug Reports": "https://github.com/hoolymama/fakeuser/issues",
+        "Source": "https://github.com/hoolymama/fakeuser",
+        "Documentation": "https://github.com/hoolymama/fakeuser#readme",
+    },
+    keywords="fake users location testing geonames randomuser geographic data",
     package_dir={"": "src"},
     packages=find_packages(where="src"),
     classifiers=[
@@ -36,7 +42,7 @@ setup(
     ],
     entry_points={
         "console_scripts": [
-            "fake-users=fake_user_generator.cli:main",
+            "fakeuser=fakeuser.cli:main",
         ],
     },
     include_package_data=True,
