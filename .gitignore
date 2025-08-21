@@ -1,0 +1,44 @@
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Cache directories
+.cache/
+cache/
+
+# Data files
+cities15000.txt
+cities1000.txt
+*.txt
+users.json
+users_realistic.json
+users*_output.json
+users*_with_*.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
